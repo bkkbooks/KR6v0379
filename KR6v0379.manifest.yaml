@@ -1,0 +1,2992 @@
+canonical_identifier: bkk:krp/KR6v0379/v1
+canonical_location: https://kanripo.org/bkk/KR6v0379/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 大唐西域記（校點本）
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B13/B13n0080.xml
+    old_id: B13n0080
+  edition:
+    short: bkk
+editions:
+- short: 補編
+  label: 補編
+  source_xml_id: wit.orig
+- short: B
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0379_000.yaml, hash: 'sha256:91a5162aaeda8d7013b284988d352c8bada996f5197b163f889b52dd746856f8'}
+  - {seq: 1, filename: KR6v0379_001.yaml, hash: 'sha256:9d74db6c9059c0f638e266484e28791e62307e72a878e94e5eb59a79393c0b87'}
+  - {seq: 2, filename: KR6v0379_002.yaml, hash: 'sha256:73f5a830ff3d2c21744a79317acd05012d9925e95cffd00c204c7992d862c4f2'}
+  - {seq: 3, filename: KR6v0379_003.yaml, hash: 'sha256:df39d4cc3b7c682779e22f0adea7fa7263a9e7bb0ed60486e47c90f6b6dc8849'}
+  - {seq: 4, filename: KR6v0379_004.yaml, hash: 'sha256:38d94a8e7f6cd849c085be17d588d2fd2742d45f7cd1be4732ee675b177ac498'}
+  - {seq: 5, filename: KR6v0379_005.yaml, hash: 'sha256:98327a4770f99559066069677981e5baf6bf324aa05e40e9523fa477f71773e6'}
+  - {seq: 6, filename: KR6v0379_006.yaml, hash: 'sha256:90aa97531505f5fe7de8c6b9bd64af880d21702473d6f999e50720487436ed40'}
+  - {seq: 7, filename: KR6v0379_007.yaml, hash: 'sha256:b7aefc692618315b6058b7e1aaabe699b1b0dd12d8182d39c2bded8be7e5507f'}
+  - {seq: 8, filename: KR6v0379_008.yaml, hash: 'sha256:58358c0958680ff98d44ebffacd91246b3b1ecbce7e9a004dd09a06bf0e1e56d'}
+  - {seq: 9, filename: KR6v0379_009.yaml, hash: 'sha256:1fe59ffe97461495c9e231fafa5e00d45b103ce57f1bccfa7254a8c53db6572d'}
+  - {seq: 10, filename: KR6v0379_010.yaml, hash: 'sha256:24cb15e11395d8053f2ea497ad422fbf61516d5dbe7075dcbd3ca229c34cb0e3'}
+  - {seq: 11, filename: KR6v0379_011.yaml, hash: 'sha256:09a6fea95e9a5b7cbb27c80ebfd1431c6221e194975e57388f203ee0e3a6962a'}
+  - {seq: 12, filename: KR6v0379_012.yaml, hash: 'sha256:19f74821337760e06d907482af2f45fdb372b6ab93bc739556413064c9da758f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0379_000.markers.yaml, hash: 'sha256:9cb13f687df3b0968cc848dc08c8d38929a8f1997461ec63fd5219d4ac88e1d8'}
+  - {seq: 1, role: markers, filename: assets/KR6v0379_001.markers.yaml, hash: 'sha256:1137bea110e31fab8fccc8ae340b61eba5c0b93872ce54cd915bf761a061f6cc'}
+  - {seq: 2, role: markers, filename: assets/KR6v0379_002.markers.yaml, hash: 'sha256:6342b6de41b2a9f5aae1f28f46279812c1e4813d8979a50a456473d17631e310'}
+  - {seq: 3, role: markers, filename: assets/KR6v0379_003.markers.yaml, hash: 'sha256:e4fd2051d5fffdc035f7edc59f4666ce20e9cf8f36b30412e96a554ac954ea67'}
+  - {seq: 4, role: markers, filename: assets/KR6v0379_004.markers.yaml, hash: 'sha256:55864b1bee8fa76a87be2aefa125ad1d951c332236ed81e8415ca274c5524999'}
+  - {seq: 5, role: markers, filename: assets/KR6v0379_005.markers.yaml, hash: 'sha256:75dd6b94f06bd682d73bb0fead247837e7b378adca685ed5e834ff69310bff7e'}
+  - {seq: 6, role: markers, filename: assets/KR6v0379_006.markers.yaml, hash: 'sha256:0da21e60b939a7ea82ebfbb233b693de72e238e1652436b098cc000b01268ef4'}
+  - {seq: 7, role: markers, filename: assets/KR6v0379_007.markers.yaml, hash: 'sha256:db29f7b2a565b223fa29700de2a864b89d50ff7de62e9102e3ea342307790ee4'}
+  - {seq: 8, role: markers, filename: assets/KR6v0379_008.markers.yaml, hash: 'sha256:27ac3e1569ba89e7929283573fe43437f4c252aa22cf0e35379f1f599373cc6d'}
+  - {seq: 9, role: markers, filename: assets/KR6v0379_009.markers.yaml, hash: 'sha256:f76181d31764875abdf24f4766ebe3e0cd55ff67c889eeac26958d4d434e5286'}
+  - {seq: 10, role: markers, filename: assets/KR6v0379_010.markers.yaml, hash: 'sha256:dd675462e216e0cb58bc7838c9fc3758d8af4e12c2f7ce2e89806f5ffb5cc9f4'}
+  - {seq: 11, role: markers, filename: assets/KR6v0379_011.markers.yaml, hash: 'sha256:90c558bbe413fb7becd9bc53ee8650adbb1bd3515c0e7c3b34ab11d48d9bede8'}
+  - {seq: 12, role: markers, filename: assets/KR6v0379_012.markers.yaml, hash: 'sha256:14f50404d4678123a5a513bbacf178a3642fff9d6ee0bc8dd69eb28b2df00bb9'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0379_B_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 校點說明
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0379_B_000-mulu-2
+    span:
+    - front
+    - 489
+    - 489
+  label: 目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0379_B_000-mulu-3
+    span:
+    - front
+    - 2568
+    - 2568
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0379_B_000-mulu-4
+    span:
+    - front
+    - 2568
+    - 2568
+  label: 敬播序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0379_B_000-mulu-5
+    span:
+    - front
+    - 3286
+    - 3286
+  label: 志寧序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0379_B_000-mulu-6
+    span:
+    - front
+    - 4109
+    - 4109
+  label: 原序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-juan-start
+    span:
+    - body
+    - 0
+    - 7508
+  label: 大唐西域記卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 三十四國
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-2
+    span:
+    - body
+    - 157
+    - 157
+  label: 阿耆尼國
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-3
+    span:
+    - body
+    - 383
+    - 383
+  label: 屈支國
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-4
+    span:
+    - body
+    - 553
+    - 553
+  label: 國東荒城
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-5
+    span:
+    - body
+    - 704
+    - 704
+  label: 昭怙釐伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-6
+    span:
+    - body
+    - 802
+    - 802
+  label: 大會所
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-7
+    span:
+    - body
+    - 930
+    - 930
+  label: 阿奢理貳伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-8
+    span:
+    - body
+    - 1283
+    - 1283
+  label: 跋祿迦國
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-9
+    span:
+    - body
+    - 1359
+    - 1359
+  label: 凌山及大清池
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-10
+    span:
+    - body
+    - 1538
+    - 1538
+  label: 素葉水城
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-11
+    span:
+    - body
+    - 1609
+    - 1609
+  label: 窣利地區總述
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-12
+    span:
+    - body
+    - 1744
+    - 1744
+  label: 千泉
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-13
+    span:
+    - body
+    - 1847
+    - 1847
+  label: 呾邏私城
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-14
+    span:
+    - body
+    - 1885
+    - 1885
+  label: 小孤城
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-15
+    span:
+    - body
+    - 1942
+    - 1942
+  label: 白水城　恭御城
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-16
+    span:
+    - body
+    - 2019
+    - 2019
+  label: 笯赤建國
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-17
+    span:
+    - body
+    - 2096
+    - 2096
+  label: 赭時國
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-18
+    span:
+    - body
+    - 2155
+    - 2155
+  label: 㤄捍國及窣堵利瑟那國
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-19
+    span:
+    - body
+    - 2294
+    - 2294
+  label: 大沙磧
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-20
+    span:
+    - body
+    - 2345
+    - 2345
+  label: 颯秣建國
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-21
+    span:
+    - body
+    - 2485
+    - 2485
+  label: 弭秣賀　劫布呾那　屈霜你迦　喝捍　捕喝　伐地　貨利習彌伽等七國
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-22
+    span:
+    - body
+    - 2807
+    - 2807
+  label: 羯霜那國
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-23
+    span:
+    - body
+    - 2868
+    - 2868
+  label: 鐵門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-24
+    span:
+    - body
+    - 2921
+    - 2921
+  label: 覩貨邏國故地總述
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-25
+    span:
+    - body
+    - 3173
+    - 3173
+  label: 呾蜜　赤鄂衍那　忽露摩　愉漫　鞠和衍那　鑊沙　珂咄羅　拘謎陀　縛伽浪　紇露悉泯健　忽懍等十一國
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-26
+    span:
+    - body
+    - 3751
+    - 3751
+  label: 縛喝國
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-27
+    span:
+    - body
+    - 3836
+    - 3836
+  label: 納縛僧伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-28
+    span:
+    - body
+    - 4227
+    - 4227
+  label: 提謂城及波利城
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-29
+    span:
+    - body
+    - 4460
+    - 4460
+  label: 銳秣陀國及胡寔健國
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-30
+    span:
+    - body
+    - 4536
+    - 4536
+  label: 呾剌健國
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-31
+    span:
+    - body
+    - 4584
+    - 4584
+  label: 揭職國
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-32
+    span:
+    - body
+    - 4715
+    - 4715
+  label: 梵衍那國
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-33
+    span:
+    - body
+    - 4872
+    - 4872
+  label: 大佛像
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-34
+    span:
+    - body
+    - 4995
+    - 4995
+  label: 小川澤僧伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-35
+    span:
+    - body
+    - 5269
+    - 5269
+  label: 迦畢試國
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-36
+    span:
+    - body
+    - 5482
+    - 5482
+  label: 質子伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-37
+    span:
+    - body
+    - 5875
+    - 5875
+  label: 曷邏怙羅僧伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-38
+    span:
+    - body
+    - 6125
+    - 6125
+  label: 阿路猱山
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-39
+    span:
+    - body
+    - 6309
+    - 6309
+  label: 大雪山龍池
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-40
+    span:
+    - body
+    - 7153
+    - 7153
+  label: 舊王伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0379_B_001-mulu-41
+    span:
+    - body
+    - 7318
+    - 7318
+  label: 比羅娑洛山
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-juan-start
+    span:
+    - body
+    - 0
+    - 9173
+  label: 大唐西域記卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 三國
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-2
+    span:
+    - body
+    - 14
+    - 14
+  label: 印度總述
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-3
+    span:
+    - body
+    - 18
+    - 18
+  label: 名稱
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-4
+    span:
+    - body
+    - 191
+    - 191
+  label: 疆域
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-5
+    span:
+    - body
+    - 285
+    - 285
+  label: 數量
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-6
+    span:
+    - body
+    - 460
+    - 460
+  label: 歲時
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-7
+    span:
+    - body
+    - 1026
+    - 1026
+  label: 宮室
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-8
+    span:
+    - body
+    - 1284
+    - 1284
+  label: 衣飾
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-9
+    span:
+    - body
+    - 1653
+    - 1653
+  label: 饌食
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-10
+    span:
+    - body
+    - 1750
+    - 1750
+  label: 文字
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-11
+    span:
+    - body
+    - 1871
+    - 1871
+  label: 教育
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-12
+    span:
+    - body
+    - 2187
+    - 2187
+  label: 佛教
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-13
+    span:
+    - body
+    - 2491
+    - 2491
+  label: 族姓
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-14
+    span:
+    - body
+    - 2632
+    - 2632
+  label: 兵術
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-15
+    span:
+    - body
+    - 2790
+    - 2790
+  label: 刑法
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-16
+    span:
+    - body
+    - 3100
+    - 3100
+  label: 致敬
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-17
+    span:
+    - body
+    - 3253
+    - 3253
+  label: 病死
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-18
+    span:
+    - body
+    - 3499
+    - 3499
+  label: 賦稅
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-19
+    span:
+    - body
+    - 3647
+    - 3647
+  label: 物產
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-20
+    span:
+    - body
+    - 4076
+    - 4076
+  label: 濫波國
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-21
+    span:
+    - body
+    - 4237
+    - 4237
+  label: 那揭羅曷國
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-22
+    span:
+    - body
+    - 4567
+    - 4567
+  label: 小石嶺影窟
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-23
+    span:
+    - body
+    - 5028
+    - 5028
+  label: 醯羅城
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-24
+    span:
+    - body
+    - 5443
+    - 5443
+  label: 健馱邏國
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-25
+    span:
+    - body
+    - 5656
+    - 5656
+  label: 迦膩色迦王窣堵波
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-26
+    span:
+    - body
+    - 6685
+    - 6685
+  label: 迦膩色迦王伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-27
+    span:
+    - body
+    - 7510
+    - 7510
+  label: 布色羯邏伐底城
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-28
+    span:
+    - body
+    - 7915
+    - 7915
+  label: 跋虜沙城
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0379_B_002-mulu-29
+    span:
+    - body
+    - 8370
+    - 8370
+  label: 烏鐸迦漢荼城及娑羅覩邏邑
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0379_B_003-juan-start
+    span:
+    - body
+    - 0
+    - 8110
+  label: 大唐西域記卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0379_B_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 八國
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0379_B_003-mulu-2
+    span:
+    - body
+    - 42
+    - 42
+  label: 烏仗那國
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0379_B_003-mulu-3
+    span:
+    - body
+    - 312
+    - 312
+  label: 阿波邏羅龍泉
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0379_B_003-mulu-4
+    span:
+    - body
+    - 647
+    - 647
+  label: 醯羅山等地
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0379_B_003-mulu-5
+    span:
+    - body
+    - 1592
+    - 1592
+  label: 藍勃盧山龍池
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0379_B_003-mulu-6
+    span:
+    - body
+    - 2671
+    - 2671
+  label: 達麗羅川
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0379_B_003-mulu-7
+    span:
+    - body
+    - 2873
+    - 2873
+  label: 鉢露羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0379_B_003-mulu-8
+    span:
+    - body
+    - 3034
+    - 3034
+  label: 呾叉始羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0379_B_003-mulu-9
+    span:
+    - body
+    - 3124
+    - 3124
+  label: 醫羅鉢呾邏龍池
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0379_B_003-mulu-10
+    span:
+    - body
+    - 3492
+    - 3492
+  label: 南山窣堵波
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0379_B_003-mulu-11
+    span:
+    - body
+    - 4285
+    - 4285
+  label: 僧訶補羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0379_B_003-mulu-12
+    span:
+    - body
+    - 4595
+    - 4595
+  label: 大石門
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0379_B_003-mulu-13
+    span:
+    - body
+    - 4863
+    - 4863
+  label: 烏剌尸國
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0379_B_003-mulu-14
+    span:
+    - body
+    - 5002
+    - 5002
+  label: 迦溼彌羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0379_B_003-mulu-15
+    span:
+    - body
+    - 5154
+    - 5154
+  label: 龍池傳說
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0379_B_003-mulu-16
+    span:
+    - body
+    - 5490
+    - 5490
+  label: 五百羅漢僧傳說
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0379_B_003-mulu-17
+    span:
+    - body
+    - 5686
+    - 5686
+  label: 迦溼彌羅結集
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0379_B_003-mulu-18
+    span:
+    - body
+    - 6557
+    - 6557
+  label: 雪山下王傳說
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0379_B_003-mulu-19
+    span:
+    - body
+    - 6859
+    - 6859
+  label: 佛牙伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0379_B_003-mulu-20
+    span:
+    - body
+    - 7438
+    - 7438
+  label: 北山崖間小伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0379_B_003-mulu-21
+    span:
+    - body
+    - 7834
+    - 7834
+  label: 半笯蹉國
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0379_B_003-mulu-22
+    span:
+    - body
+    - 7970
+    - 7970
+  label: 曷邏闍補羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0379_B_004-juan-start
+    span:
+    - body
+    - 0
+    - 7271
+  label: 大唐西域記卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0379_B_004-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 十五國
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0379_B_004-mulu-2
+    span:
+    - body
+    - 82
+    - 82
+  label: 磔迦國
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0379_B_004-mulu-3
+    span:
+    - body
+    - 197
+    - 197
+  label: 大族王與幼日王
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0379_B_004-mulu-4
+    span:
+    - body
+    - 991
+    - 991
+  label: 大族王與迦溼彌羅
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0379_B_004-mulu-5
+    span:
+    - body
+    - 1280
+    - 1280
+  label: 故城僧伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0379_B_004-mulu-6
+    span:
+    - body
+    - 1453
+    - 1453
+  label: 至那僕底國
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0379_B_004-mulu-7
+    span:
+    - body
+    - 1871
+    - 1871
+  label: 闍爛達羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0379_B_004-mulu-8
+    span:
+    - body
+    - 2095
+    - 2095
+  label: 屈露多等三國
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0379_B_004-mulu-9
+    span:
+    - body
+    - 2327
+    - 2327
+  label: 設多圖盧國
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0379_B_004-mulu-10
+    span:
+    - body
+    - 2474
+    - 2474
+  label: 波理夜呾羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0379_B_004-mulu-11
+    span:
+    - body
+    - 2593
+    - 2593
+  label: 秣兔羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0379_B_004-mulu-12
+    span:
+    - body
+    - 3237
+    - 3237
+  label: 薩他泥溼伐羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0379_B_004-mulu-13
+    span:
+    - body
+    - 3786
+    - 3786
+  label: 窣祿勤那國
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0379_B_004-mulu-14
+    span:
+    - body
+    - 4328
+    - 4328
+  label: 秣底補羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0379_B_004-mulu-15
+    span:
+    - body
+    - 4427
+    - 4427
+  label: 德光伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0379_B_004-mulu-16
+    span:
+    - body
+    - 4736
+    - 4736
+  label: 大伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0379_B_004-mulu-17
+    span:
+    - body
+    - 5740
+    - 5740
+  label: 摩裕羅城
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0379_B_004-mulu-18
+    span:
+    - body
+    - 5878
+    - 5878
+  label: 婆羅吸摩補羅等二國
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0379_B_004-mulu-19
+    span:
+    - body
+    - 6094
+    - 6094
+  label: 瞿毘霜那國
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0379_B_004-mulu-20
+    span:
+    - body
+    - 6273
+    - 6273
+  label: 堊醯掣呾羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0379_B_004-mulu-21
+    span:
+    - body
+    - 6439
+    - 6439
+  label: 毘羅刪拏國
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0379_B_004-mulu-22
+    span:
+    - body
+    - 6595
+    - 6595
+  label: 劫比他國
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0379_B_005-juan-start
+    span:
+    - body
+    - 0
+    - 7083
+  label: 大唐西域記卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0379_B_005-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 六國
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0379_B_005-mulu-2
+    span:
+    - body
+    - 32
+    - 32
+  label: 羯若鞠闍國
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0379_B_005-mulu-3
+    span:
+    - body
+    - 168
+    - 168
+  label: 曲女城
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0379_B_005-mulu-4
+    span:
+    - body
+    - 638
+    - 638
+  label: 戒日王
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0379_B_005-mulu-5
+    span:
+    - body
+    - 1568
+    - 1568
+  label: 玄奘與戒日王
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0379_B_005-mulu-6
+    span:
+    - body
+    - 1935
+    - 1935
+  label: 曲女城之會
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0379_B_005-mulu-7
+    span:
+    - body
+    - 2841
+    - 2841
+  label: 殑伽河伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0379_B_005-mulu-8
+    span:
+    - body
+    - 3273
+    - 3273
+  label: 納縛提婆矩羅城
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0379_B_005-mulu-9
+    span:
+    - body
+    - 3536
+    - 3536
+  label: 阿踰陀國
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0379_B_005-mulu-10
+    span:
+    - body
+    - 3791
+    - 3791
+  label: 無著與世親
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0379_B_005-mulu-11
+    span:
+    - body
+    - 4539
+    - 4539
+  label: 阿耶穆佉國
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0379_B_005-mulu-12
+    span:
+    - body
+    - 4757
+    - 4757
+  label: 鉢邏耶伽國
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0379_B_005-mulu-13
+    span:
+    - body
+    - 5072
+    - 5072
+  label: 城中天祠
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0379_B_005-mulu-14
+    span:
+    - body
+    - 5329
+    - 5329
+  label: 大施場
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0379_B_005-mulu-15
+    span:
+    - body
+    - 5778
+    - 5778
+  label: 憍賞彌國
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0379_B_005-mulu-16
+    span:
+    - body
+    - 6336
+    - 6336
+  label: 迦奢布羅城
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0379_B_005-mulu-17
+    span:
+    - body
+    - 6796
+    - 6796
+  label: 鞞索迦國
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0379_B_006-juan-start
+    span:
+    - body
+    - 0
+    - 8329
+  label: 大唐西域記卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0379_B_006-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 四國
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0379_B_006-mulu-2
+    span:
+    - body
+    - 24
+    - 24
+  label: 室羅伐悉底國
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0379_B_006-mulu-3
+    span:
+    - body
+    - 432
+    - 432
+  label: 逝多林給孤獨園
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0379_B_006-mulu-4
+    span:
+    - body
+    - 1133
+    - 1133
+  label: 伽藍附近傳說
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0379_B_006-mulu-5
+    span:
+    - body
+    - 1844
+    - 1844
+  label: 毘盧擇迦王傳說
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0379_B_006-mulu-6
+    span:
+    - body
+    - 2400
+    - 2400
+  label: 故城
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0379_B_006-mulu-7
+    span:
+    - body
+    - 2497
+    - 2497
+  label: 劫比羅伐窣堵國
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0379_B_006-mulu-8
+    span:
+    - body
+    - 2620
+    - 2620
+  label: 淨飯王宮城
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0379_B_006-mulu-9
+    span:
+    - body
+    - 3173
+    - 3173
+  label: 太子踰城處
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0379_B_006-mulu-10
+    span:
+    - body
+    - 3241
+    - 3241
+  label: 二故城
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0379_B_006-mulu-11
+    span:
+    - body
+    - 3435
+    - 3435
+  label: 太子坐樹陰處
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0379_B_006-mulu-12
+    span:
+    - body
+    - 3497
+    - 3497
+  label: 釋種誅死處
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0379_B_006-mulu-13
+    span:
+    - body
+    - 3788
+    - 3788
+  label: 尼拘律樹林
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0379_B_006-mulu-14
+    span:
+    - body
+    - 4284
+    - 4284
+  label: 臘伐尼林
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0379_B_006-mulu-15
+    span:
+    - body
+    - 4713
+    - 4713
+  label: 藍摩國
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0379_B_006-mulu-16
+    span:
+    - body
+    - 5272
+    - 5272
+  label: 太子解衣剃髮處
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0379_B_006-mulu-17
+    span:
+    - body
+    - 5880
+    - 5880
+  label: 拘尸那揭羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0379_B_006-mulu-18
+    span:
+    - body
+    - 5962
+    - 5962
+  label: 娑羅林
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0379_B_006-mulu-19
+    span:
+    - body
+    - 6484
+    - 6484
+  label: 蘇跋陀羅窣堵波
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0379_B_006-mulu-20
+    span:
+    - body
+    - 7308
+    - 7308
+  label: 焚身窣堵波
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0379_B_006-mulu-21
+    span:
+    - body
+    - 7902
+    - 7902
+  label: 大邑聚
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0379_B_007-juan-start
+    span:
+    - body
+    - 0
+    - 7208
+  label: 大唐西域記卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0379_B_007-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 五國
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0379_B_007-mulu-2
+    span:
+    - body
+    - 28
+    - 28
+  label: 婆羅痆斯國
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0379_B_007-mulu-3
+    span:
+    - body
+    - 251
+    - 251
+  label: 鹿野伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0379_B_007-mulu-4
+    span:
+    - body
+    - 863
+    - 863
+  label: 三龍池
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0379_B_007-mulu-5
+    span:
+    - body
+    - 1431
+    - 1431
+  label: 憍陳如等五人傳說
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0379_B_007-mulu-6
+    span:
+    - body
+    - 2133
+    - 2133
+  label: 施鹿林東涸池
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0379_B_007-mulu-7
+    span:
+    - body
+    - 2824
+    - 2824
+  label: 三獸窣堵波
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0379_B_007-mulu-8
+    span:
+    - body
+    - 3170
+    - 3170
+  label: 戰主國
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0379_B_007-mulu-9
+    span:
+    - body
+    - 3340
+    - 3340
+  label: 阿避陀羯剌拏僧伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0379_B_007-mulu-10
+    span:
+    - body
+    - 3676
+    - 3676
+  label: 摩訶娑羅邑
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0379_B_007-mulu-11
+    span:
+    - body
+    - 4086
+    - 4086
+  label: 吠舍釐國
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0379_B_007-mulu-12
+    span:
+    - body
+    - 4567
+    - 4567
+  label: 菴沒羅女園
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0379_B_007-mulu-13
+    span:
+    - body
+    - 5508
+    - 5508
+  label: 吠舍釐結集
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0379_B_007-mulu-14
+    span:
+    - body
+    - 5902
+    - 5902
+  label: 溼吠多補羅僧伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0379_B_007-mulu-15
+    span:
+    - body
+    - 6359
+    - 6359
+  label: 弗栗恃國
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0379_B_007-mulu-16
+    span:
+    - body
+    - 6992
+    - 6992
+  label: 尼波羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0379_B_008-juan-start
+    span:
+    - body
+    - 0
+    - 11273
+  label: 大唐西域記卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0379_B_008-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 一國
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0379_B_008-mulu-2
+    span:
+    - body
+    - 7
+    - 7
+  label: 摩揭陀國上
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0379_B_008-mulu-3
+    span:
+    - body
+    - 127
+    - 127
+  label: 波吒釐子城
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0379_B_008-mulu-4
+    span:
+    - body
+    - 637
+    - 637
+  label: 故宮北石柱
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0379_B_008-mulu-5
+    span:
+    - body
+    - 1666
+    - 1666
+  label: 大石柱
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0379_B_008-mulu-6
+    span:
+    - body
+    - 2400
+    - 2400
+  label: 屈屈吒阿濫摩僧伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0379_B_008-mulu-7
+    span:
+    - body
+    - 2752
+    - 2752
+  label: 建犍椎聲窣堵波
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0379_B_008-mulu-8
+    span:
+    - body
+    - 3447
+    - 3447
+  label: 馬鳴與婆羅門
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0379_B_008-mulu-9
+    span:
+    - body
+    - 3859
+    - 3859
+  label: 鞮羅釋迦伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0379_B_008-mulu-10
+    span:
+    - body
+    - 4256
+    - 4256
+  label: 德慧伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0379_B_008-mulu-11
+    span:
+    - body
+    - 5462
+    - 5462
+  label: 戒賢伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0379_B_008-mulu-12
+    span:
+    - body
+    - 5929
+    - 5929
+  label: 伽耶城
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0379_B_008-mulu-13
+    span:
+    - body
+    - 6150
+    - 6150
+  label: 前正覺山
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0379_B_008-mulu-14
+    span:
+    - body
+    - 6494
+    - 6494
+  label: 菩提樹垣
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0379_B_008-mulu-15
+    span:
+    - body
+    - 9132
+    - 9132
+  label: 菩提樹垣附近
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0379_B_009-juan-start
+    span:
+    - body
+    - 0
+    - 9344
+  label: 大唐西域記卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0379_B_009-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 摩揭陀國下
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0379_B_009-mulu-2
+    span:
+    - body
+    - 12
+    - 12
+  label: 香象池
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0379_B_009-mulu-3
+    span:
+    - body
+    - 723
+    - 723
+  label: 雞足山
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0379_B_009-mulu-4
+    span:
+    - body
+    - 1219
+    - 1219
+  label: 佛陀伐那山及杖林
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0379_B_009-mulu-5
+    span:
+    - body
+    - 2183
+    - 2183
+  label: 上茅宮城
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0379_B_009-mulu-6
+    span:
+    - body
+    - 2872
+    - 2872
+  label: 鷲峯山
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0379_B_009-mulu-7
+    span:
+    - body
+    - 3351
+    - 3351
+  label: 毘布羅山
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0379_B_009-mulu-8
+    span:
+    - body
+    - 4198
+    - 4198
+  label: 迦蘭陀竹園
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0379_B_009-mulu-9
+    span:
+    - body
+    - 4561
+    - 4561
+  label: 第一結集
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0379_B_009-mulu-10
+    span:
+    - body
+    - 5403
+    - 5403
+  label: 迦蘭陀池
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0379_B_009-mulu-11
+    span:
+    - body
+    - 5491
+    - 5491
+  label: 王舍城
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0379_B_009-mulu-12
+    span:
+    - body
+    - 5909
+    - 5909
+  label: 那爛陀僧伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0379_B_009-mulu-13
+    span:
+    - body
+    - 6751
+    - 6751
+  label: 那爛陀伽藍四周
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0379_B_009-mulu-14
+    span:
+    - body
+    - 7371
+    - 7371
+  label: 拘理迦邑
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0379_B_009-mulu-15
+    span:
+    - body
+    - 7770
+    - 7770
+  label: 迦羅臂拏迦邑
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0379_B_009-mulu-16
+    span:
+    - body
+    - 8380
+    - 8380
+  label: 因陀羅勢羅窶訶山
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0379_B_009-mulu-17
+    span:
+    - body
+    - 8735
+    - 8735
+  label: 迦布德迦伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0379_B_010-juan-start
+    span:
+    - body
+    - 0
+    - 8462
+  label: 大唐西域記卷第十
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0379_B_010-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 十七國
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0379_B_010-mulu-2
+    span:
+    - body
+    - 90
+    - 90
+  label: 伊爛拏鉢伐多國
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0379_B_010-mulu-3
+    span:
+    - body
+    - 1049
+    - 1049
+  label: 瞻波國
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0379_B_010-mulu-4
+    span:
+    - body
+    - 1300
+    - 1300
+  label: 羯朱嗢祇羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0379_B_010-mulu-5
+    span:
+    - body
+    - 1481
+    - 1481
+  label: 奔那伐彈那國
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0379_B_010-mulu-6
+    span:
+    - body
+    - 1784
+    - 1784
+  label: 迦摩縷波國
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0379_B_010-mulu-7
+    span:
+    - body
+    - 2453
+    - 2453
+  label: 三摩呾吒國及以東六國
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0379_B_010-mulu-8
+    span:
+    - body
+    - 2736
+    - 2736
+  label: 耽摩栗底國
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0379_B_010-mulu-9
+    span:
+    - body
+    - 2885
+    - 2885
+  label: 羯羅拏蘇伐剌那國
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0379_B_010-mulu-10
+    span:
+    - body
+    - 3427
+    - 3427
+  label: 烏荼國
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0379_B_010-mulu-11
+    span:
+    - body
+    - 3775
+    - 3775
+  label: 恭御陀國
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0379_B_010-mulu-12
+    span:
+    - body
+    - 3956
+    - 3956
+  label: 羯𩜁伽國
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0379_B_010-mulu-13
+    span:
+    - body
+    - 4246
+    - 4246
+  label: 憍薩羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0379_B_010-mulu-14
+    span:
+    - body
+    - 4355
+    - 4355
+  label: 龍猛興提婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0379_B_010-mulu-15
+    span:
+    - body
+    - 5259
+    - 5259
+  label: 跋邏末羅耆釐山
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0379_B_010-mulu-16
+    span:
+    - body
+    - 5820
+    - 5820
+  label: 案達羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0379_B_010-mulu-17
+    span:
+    - body
+    - 6439
+    - 6439
+  label: 馱那羯磔迦國
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0379_B_010-mulu-18
+    span:
+    - body
+    - 7265
+    - 7265
+  label: 珠利耶國
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0379_B_010-mulu-19
+    span:
+    - body
+    - 7630
+    - 7630
+  label: 達羅毘荼國
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0379_B_010-mulu-20
+    span:
+    - body
+    - 7998
+    - 7998
+  label: 秣羅矩吒國
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-juan-start
+    span:
+    - body
+    - 0
+    - 8836
+  label: 大唐西域記卷第十一
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 二十三國
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-2
+    span:
+    - body
+    - 138
+    - 138
+  label: 僧伽羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-3
+    span:
+    - body
+    - 200
+    - 200
+  label: 寶渚傳說
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-4
+    span:
+    - body
+    - 981
+    - 981
+  label: 僧伽羅傳說
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-5
+    span:
+    - body
+    - 2314
+    - 2314
+  label: 佛教二部
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-6
+    span:
+    - body
+    - 2926
+    - 2926
+  label: 那羅稽羅洲
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-7
+    span:
+    - body
+    - 3221
+    - 3221
+  label: 恭建那補羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-8
+    span:
+    - body
+    - 3621
+    - 3621
+  label: 摩訶剌侘國
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-9
+    span:
+    - body
+    - 3993
+    - 3993
+  label: 阿折羅伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-10
+    span:
+    - body
+    - 4319
+    - 4319
+  label: 跋祿羯呫婆國
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-11
+    span:
+    - body
+    - 4438
+    - 4438
+  label: 摩臘婆國
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-12
+    span:
+    - body
+    - 5307
+    - 5307
+  label: 阿吒釐國
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-13
+    span:
+    - body
+    - 5442
+    - 5442
+  label: 契吒國
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-14
+    span:
+    - body
+    - 5535
+    - 5535
+  label: 伐臘毘國
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-15
+    span:
+    - body
+    - 5835
+    - 5835
+  label: 阿難陀補羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-16
+    span:
+    - body
+    - 5937
+    - 5937
+  label: 蘇剌侘國
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-17
+    span:
+    - body
+    - 6122
+    - 6122
+  label: 瞿折羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-18
+    span:
+    - body
+    - 6244
+    - 6244
+  label: 鄔闍衍那國
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-19
+    span:
+    - body
+    - 6367
+    - 6367
+  label: 擲枳陀國
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-20
+    span:
+    - body
+    - 6482
+    - 6482
+  label: 摩醯溼伐羅補羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-21
+    span:
+    - body
+    - 6586
+    - 6586
+  label: 信度國
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-22
+    span:
+    - body
+    - 7027
+    - 7027
+  label: 茂羅三部盧國
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-23
+    span:
+    - body
+    - 7230
+    - 7230
+  label: 鉢伐多國
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-24
+    span:
+    - body
+    - 7418
+    - 7418
+  label: 阿點婆翅羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-25
+    span:
+    - body
+    - 7646
+    - 7646
+  label: 狼揭羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-26
+    span:
+    - body
+    - 7825
+    - 7825
+  label: 波剌斯等三國
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-27
+    span:
+    - body
+    - 8131
+    - 8131
+  label: 臂多勢羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-28
+    span:
+    - body
+    - 8342
+    - 8342
+  label: 阿軬荼國
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0379_B_011-mulu-29
+    span:
+    - body
+    - 8620
+    - 8620
+  label: 伐剌拏國
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-juan-start
+    span:
+    - body
+    - 0
+    - 11120
+  label: 大唐西域記卷第十二
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 二十二國
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-2
+    span:
+    - body
+    - 99
+    - 99
+  label: 漕矩吒國
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-3
+    span:
+    - body
+    - 474
+    - 474
+  label: 弗栗恃薩儻那國
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-4
+    span:
+    - body
+    - 546
+    - 546
+  label: 婆羅犀那大嶺
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-5
+    span:
+    - body
+    - 702
+    - 702
+  label: 安呾羅縛國及闊悉多國
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-6
+    span:
+    - body
+    - 921
+    - 921
+  label: 活國
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-7
+    span:
+    - body
+    - 1033
+    - 1033
+  label: 葱嶺
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-8
+    span:
+    - body
+    - 1121
+    - 1121
+  label: 瞢健　阿利尼　曷邏胡　訖栗瑟摩　鉢利曷等五國
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-9
+    span:
+    - body
+    - 1414
+    - 1414
+  label: 呬摩呾羅國
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-10
+    span:
+    - body
+    - 1605
+    - 1605
+  label: 鉢鐸創那　淫薄健　屈浪拏等三國
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-11
+    span:
+    - body
+    - 1929
+    - 1929
+  label: 達摩悉鐵帝　尸棄尼　商彌等三國
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-12
+    span:
+    - body
+    - 2783
+    - 2783
+  label: 波謎羅川
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-13
+    span:
+    - body
+    - 3068
+    - 3068
+  label: 朅盤陀國
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-14
+    span:
+    - body
+    - 4097
+    - 4097
+  label: 烏鎩國
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-15
+    span:
+    - body
+    - 4607
+    - 4607
+  label: 佉沙國
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-16
+    span:
+    - body
+    - 4780
+    - 4780
+  label: 斫句迦國
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-17
+    span:
+    - body
+    - 5094
+    - 5094
+  label: 瞿薩旦那國
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-18
+    span:
+    - body
+    - 5707
+    - 5707
+  label: 王城附近諸伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-19
+    span:
+    - body
+    - 6206
+    - 6206
+  label: 勃伽夷城及鼠壤墳
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-20
+    span:
+    - body
+    - 6800
+    - 6800
+  label: 娑摩若僧伽藍
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-21
+    span:
+    - body
+    - 7236
+    - 7236
+  label: 蠶桑傳入之始
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-22
+    span:
+    - body
+    - 7522
+    - 7522
+  label: 城東南大河
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-23
+    span:
+    - body
+    - 7950
+    - 7950
+  label: 戰地
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-24
+    span:
+    - body
+    - 8057
+    - 8057
+  label: 󰁨摩城及尼壤城
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-25
+    span:
+    - body
+    - 8521
+    - 8521
+  label: 大流沙及以東行路
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-26
+    span:
+    - body
+    - 8686
+    - 8686
+  label: 跋
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0379_B_012-mulu-27
+    span:
+    - body
+    - 8778
+    - 8778
+  label: 贊
+  type: mulu
+  level: 1
+hash: sha256:8361f7258d4af62178ed3851d4fef83a4d9b6376532d1d75cb2f8b2c3eac551c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
