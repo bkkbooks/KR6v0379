@@ -19,7 +19,7 @@ metadata:
     short: B
 assets:
   parts:
-  - {seq: 0, filename: KR6v0379_000-B.yaml, hash: 'sha256:111326c522f87e4bc39ed79658d9f22422917357f8232ebcd61edb6b87ff7f97'}
+  - {seq: 0, filename: KR6v0379_000-B.yaml, hash: 'sha256:468bd8ae3184f9e5944aa8e260a20d7e6d0db6bca5d1210c18267dc5ea85ab35'}
   - {seq: 1, filename: KR6v0379_001-B.yaml, hash: 'sha256:4c909e605a3eea5820f4e06e5b0d6d5e0c54f5935a0fa3660c00c4a61bf9c420'}
   - {seq: 2, filename: KR6v0379_002-B.yaml, hash: 'sha256:db4417c8fef0d9d3c91d8ef423528e0043fbcee85bea14b16c506ed1764f3034'}
   - {seq: 3, filename: KR6v0379_003-B.yaml, hash: 'sha256:78d9162f889dc1b9353c109e893af62ceed01213a3943556f7acc1011c1626e9'}
@@ -33,7 +33,7 @@ assets:
   - {seq: 11, filename: KR6v0379_011-B.yaml, hash: 'sha256:27c33a460af61ba9d639f4739aa74a047c08130ae32b14d0c03a9e94ea0fdb57'}
   - {seq: 12, filename: KR6v0379_012-B.yaml, hash: 'sha256:14ab5bccaefab00c41d2e7cc5d3c5ed6f05c65c93bbe0fcb48eb9e7380d25854'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0379_000-B.markers.yaml, hash: 'sha256:c9d2f494ca87e3bb48af6f6e05d3165f0264a305d9dff518b36667912b8beeb9'}
+  - {seq: 0, role: markers, filename: assets/KR6v0379_000-B.markers.yaml, hash: 'sha256:33b675cdb409973d44c4758af0530db10fcd1e56eda4875b5a1d9363a4bde3b7'}
   - {seq: 1, role: markers, filename: assets/KR6v0379_001-B.markers.yaml, hash: 'sha256:4b812dc40258a06a290e8a283ff5caaf925efb879671cdc7c163b32dbb22a6f1'}
   - {seq: 2, role: markers, filename: assets/KR6v0379_002-B.markers.yaml, hash: 'sha256:df437ed173c9990e23ea9f751ad6000a3d40fb703f69e7c6ada831f0950a2ec5'}
   - {seq: 3, role: markers, filename: assets/KR6v0379_003-B.markers.yaml, hash: 'sha256:2401868af395563424554d6e21129aafcfa6e9592f62b13085bea5cc48764504'}
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0379_B_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 校點說明
@@ -61,7 +61,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0379_B_000-mulu-2
     span:
-    - front
+    - body
     - 489
     - 489
   label: 目錄
@@ -71,7 +71,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0379_B_000-mulu-3
     span:
-    - front
+    - body
     - 2568
     - 2568
   label: 序
@@ -81,7 +81,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0379_B_000-mulu-4
     span:
-    - front
+    - body
     - 2568
     - 2568
   label: 敬播序
@@ -91,7 +91,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0379_B_000-mulu-5
     span:
-    - front
+    - body
     - 3286
     - 3286
   label: 志寧序
@@ -101,7 +101,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0379_B_000-mulu-6
     span:
-    - front
+    - body
     - 4109
     - 4109
   label: 原序
@@ -2987,4 +2987,4 @@ table_of_contents:
   label: 贊
   type: mulu
   level: 1
-hash: sha256:3bde1a539d3925b6c3c0135af20422a7de0d971b4023d47dc5feeeea93ac4c66
+hash: sha256:f5a8af8e6526f4f254dcd8e96151da06fe56af2c236384df95dd914534ae5ba4
